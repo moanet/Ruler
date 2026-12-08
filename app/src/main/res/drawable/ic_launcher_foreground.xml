@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 横向尺身（留在自适应图标安全区内） -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26,43 h56 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-56 a4,4 0 0 1 -4,-4 v-14 a4,4 0 0 1 4,-4 z" />
+
+    <!-- 刻度：主 / 中 / 次 -->
+    <path android:strokeColor="#0B8C7B" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M29,46 v13" />
+    <path android:strokeColor="#0B8C7B" android:strokeWidth="1.5" android:strokeLineCap="round" android:pathData="M35,46 v6" />
+    <path android:strokeColor="#0B8C7B" android:strokeWidth="1.5" android:strokeLineCap="round" android:pathData="M41,46 v9" />
+    <path android:strokeColor="#0B8C7B" android:strokeWidth="1.5" android:strokeLineCap="round" android:pathData="M47,46 v6" />
+    <path android:strokeColor="#0B8C7B" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M53,46 v13" />
+    <path android:strokeColor="#0B8C7B" android:strokeWidth="1.5" android:strokeLineCap="round" android:pathData="M59,46 v6" />
+    <path android:strokeColor="#0B8C7B" android:strokeWidth="1.5" android:strokeLineCap="round" android:pathData="M65,46 v9" />
+    <path android:strokeColor="#0B8C7B" android:strokeWidth="1.5" android:strokeLineCap="round" android:pathData="M71,46 v6" />
+    <path android:strokeColor="#0B8C7B" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M77,46 v13" />
+
+</vector>

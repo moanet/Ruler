@@ -1,0 +1,19 @@
+# 构建产物
+build/
+app/build/
+.gradle/
+.kotlin/
+*.iml
+.idea/
+
+# 本机路径与签名（绝不入库）
+local.properties
+keystore/
+keystore.properties
+
+# 出包目录（APK 走 Release 附件）
+dist/
+
+# 内部文档与旧截图
+产品开发任务书.md
+preview/
