@@ -10,7 +10,7 @@
 ![Platform](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Size](https://img.shields.io/badge/APK-0.62%20MB-blue?style=flat-square)
 ![Permissions](https://img.shields.io/badge/permissions-none-success?style=flat-square)
-![Compose](https://img.shields.io/badge/Compose-not%20used-lightgrey?style=flat-square)
+[![License](https://img.shields.io/github/license/moanet/Ruler?style=flat-square)](LICENSE)
 
 </div>
 
@@ -145,4 +145,6 @@ app/src/main/java/com/mruler/ruler/
 
 ## License
 
-个人自用项目，代码供参考。未附带正式开源许可，如需复用请自行判断风险。
+[MIT](LICENSE) © 2026 moanet
+
+随便用、随便改、商用也行，保留版权与许可声明即可。软件按"原样"提供，不附带任何担保——量错了不负责。
